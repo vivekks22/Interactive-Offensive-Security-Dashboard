@@ -1,0 +1,44 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated scan results
+backend/uploads/
+
+# Generated reports
+backend/reports/Security_Report.pdf
+backend/reports/assets/bar_chart.png
+backend/reports/assets/pie_chart.png
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local SQLite database
+backend/database/*.db
+backend/database/*.db-*

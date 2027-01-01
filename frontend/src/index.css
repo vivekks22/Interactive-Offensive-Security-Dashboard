@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+/* ==========================
+   GLOBAL RESET
+========================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #0b1120;
+  color: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* ==========================
+   BACKGROUND
+========================== */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+
+  background:
+    radial-gradient(circle at top right, rgba(34,211,238,.08), transparent 30%),
+    radial-gradient(circle at bottom left, rgba(59,130,246,.08), transparent 30%),
+    #0b1120;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 100px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* ==========================
+   SELECTION
+========================== */
+
+::selection {
+  background: #22d3ee;
+  color: #001018;
+}
+
+/* ==========================
+   REUSABLE COMPONENTS
+========================== */
+
+.dashboard-card {
+  @apply rounded-3xl border border-slate-800 bg-slate-900/70 backdrop-blur-xl;
+}
+
+.card-title {
+  @apply text-2xl font-bold text-white;
+}
+
+.card-subtitle {
+  @apply mt-2 text-sm text-slate-400;
+}
+
+.badge-green {
+  @apply rounded-full bg-green-500/10 px-3 py-1 text-sm font-medium text-green-400;
+}
+
+.badge-red {
+  @apply rounded-full bg-red-500/10 px-3 py-1 text-sm font-medium text-red-400;
+}
+
+.badge-orange {
+  @apply rounded-full bg-orange-500/10 px-3 py-1 text-sm font-medium text-orange-400;
+}
+
+.badge-cyan {
+  @apply rounded-full bg-cyan-500/10 px-3 py-1 text-sm font-medium text-cyan-400;
+}
+
+.input-box {
+  @apply w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-white outline-none transition;
+}
+
+.input-box:focus {
+  @apply border-cyan-400;
+}
+
+.primary-btn {
+  @apply rounded-xl bg-cyan-500 px-5 py-3 font-semibold text-black transition;
+}
+
+.primary-btn:hover {
+  @apply bg-cyan-400;
+}
+
+.secondary-btn {
+  @apply rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 font-semibold text-white transition;
+}
+
+.secondary-btn:hover {
+  @apply border-cyan-400;
+}
+
+/* ==========================
+   ANIMATION
+========================== */
+
+.fade-up {
+  animation: fadeUp .45s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
